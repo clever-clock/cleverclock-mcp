@@ -1,0 +1,41 @@
+{
+  "name": "cleverclock-mcp",
+  "version": "0.1.0",
+  "mcpName": "dev.cleverclock/clever-clock",
+  "description": "Clever Clock's MCP server for assistants that only run local (stdio) servers: accurate time zones, conversions, meeting overlap and holidays. Forwards to https://mcp.cleverclock.dev/mcp.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "time zone",
+    "timezone",
+    "dst",
+    "holidays"
+  ],
+  "homepage": "https://cleverclock.dev/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clever-clock/cleverclock-mcp.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cleverclock-mcp": "bin/cleverclock-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
